@@ -1,0 +1,70 @@
+@charset "UTF-8";
+/* ============================= */
+/* 🎨 VARIABLES Y RESET */
+/* ============================= */
+
+:root {
+  --primary-dark: #03045E;
+  --primary: #023E8A;
+  --primary-light: #0077B6;
+  --accent: #0096C7;
+  --accent-light: #00B4D8;
+
+  --bg-soft: #CAF0F8;
+  --bg-light: #ADE8F4;
+  --bg-input: #90E0EF;
+
+  --text-main: #03045E;
+  --text-secondary: #023E8A;
+  --white: #FFFFFF;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ============================= */
+/* 🧠 TIPOGRAFÍA */
+/* ============================= */
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg-soft);
+  color: var(--text-main);
+}
+
+/* ============================= */
+/* 🔘 BOTONES GENERALES */
+/* ============================= */
+
+button, .btn {
+  background: var(--primary-light);
+  color: var(--white);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover, .btn:hover {
+  background: var(--accent);
+}
+
+/* ============================= */
+/* 🔤 INPUTS */
+/* ============================= */
+
+input, select {
+  padding: 10px;
+  border: 2px solid var(--bg-input);
+  border-radius: 8px;
+  background: var(--white);
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--accent);
+}

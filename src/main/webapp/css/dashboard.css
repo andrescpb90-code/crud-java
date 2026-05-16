@@ -1,0 +1,59 @@
+@charset "UTF-8";
+
+/* ============================= */
+/* 🧭 NAVBAR */
+/* ============================= */
+
+nav {
+  background: var(--primary-dark);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav h1 {
+  color: var(--white);
+}
+
+nav button {
+  margin-left: 10px;
+}
+
+/* ============================= */
+/* 📦 CONTENEDOR */
+/* ============================= */
+
+.container {
+  padding: 30px;
+}
+
+/* ============================= */
+/* 🧱 TARJETAS */
+/* ============================= */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--white);
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #666;
+}

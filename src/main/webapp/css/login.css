@@ -1,0 +1,50 @@
+@charset "UTF-8";
+
+/* ============================= */
+/* 🔐 LOGIN */
+/* ============================= */
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* CONTENEDOR */
+.login-container {
+  background: var(--white);
+  padding: 40px;
+  border-radius: 12px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* LOGO */
+.logo {
+  width: 160px;
+  margin-bottom: 20px;
+}
+
+/* TITULO */
+h2 {
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+.login-container input {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+/* BOTÓN */
+.login-container button {
+  width: 100%;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  margin-top: 10px;
+}

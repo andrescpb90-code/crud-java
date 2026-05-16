@@ -1,0 +1,21 @@
+# Carpetas compiladas
+bin/
+build/
+target/
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# IntelliJ
+.idea/
+
+# VSCode
+.vscode/
+
+# Archivos compilados
+*.class
+
+# Logs
+*.log

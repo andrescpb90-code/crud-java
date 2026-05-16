@@ -1,0 +1,83 @@
+@charset "UTF-8";
+/* ============================= */
+/* 📋 CONTENEDOR */
+/* ============================= */
+
+.container {
+  padding: 30px;
+}
+
+/* ============================= */
+/* 🧾 FORMULARIO */
+/* ============================= */
+
+.form-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.form-container input,
+.form-container select {
+  flex: 1 1 200px;
+}
+
+.form-container button {
+  flex: 1 1 100%;
+}
+
+/* ============================= */
+/* 📊 TABLA */
+/* ============================= */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead {
+  background: var(--primary);
+  color: var(--white);
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* FILAS */
+tbody tr:hover {
+  background: rgba(0,0,0,0.03);
+}
+
+/* ============================= */
+/* 🔘 BOTONES */
+/* ============================= */
+
+.btn-editar {
+  background: var(--primary-light);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn-eliminar {
+  background: #e74c3c;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn-editar:hover {
+  background: var(--accent);
+}
+
+.btn-eliminar:hover {
+  background: #c0392b;
+}
